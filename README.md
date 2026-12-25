@@ -1,9 +1,16 @@
 # Induction heads: information flow in an actual run
 
 This is a small CPU experiment with a pretrained two-layer attention-only model.
-There is no training. The analysis reads cached activations from an unchanged
-forward pass. It does not use eigenvalue scores, token-map tests, input controls
-or head ablations.
+There is no training. The work has two parts:
+
+1. **Trace.** Read cached activations from an unchanged forward pass, choose the
+   heads and split their contributions.
+2. **Interventions and controls.** Zero whole heads or single paths between heads,
+   and change the inputs, to test whether the traced circuit is needed.
+
+Heads are chosen on 32 sequences (seed 20261022). Results are reported on 512 new
+sequences (seed 20261127, 2048 queries) that played no part in the choice.
+Comments that say "chapter 7 inputs" mean the 32 selection sequences.
 
 ## Read the code
 
@@ -13,6 +20,10 @@ or head ablations.
 3. [pair_measurements.py](experiments/pair_measurements.py): measure attention and select heads.
 4. [pair_trace.py](experiments/pair_trace.py): read `trace_keys()` and `trace_output()`.
 5. [pair_model.py](experiments/pair_model.py): load the model; `read_run()` saves the needed activations.
+6. [head_interventions.py](experiments/head_interventions.py): head ablations, path ablations and the replaced-A control.
+7. [followup_checks.py](experiments/followup_checks.py): split the late head's query, and list the tokens that beat B.
+8. [occurrence_baseline.py](experiments/occurrence_baseline.py): B's prediction at each of the four occurrences.
+9. [token_group_check.py](experiments/token_group_check.py): P(B) against other pairs' B tokens and all other tokens.
 
 Functions have type hints. Results use `TypedDict` so the editor can show their keys.
 Names, comments and output use plain English.
@@ -23,7 +34,7 @@ Each sequence has four different A-to-B pairs. Each pair occurs four times.
 Every round has a new pair order. Each pair has 1–9 random background tokens
 before it. The background excludes pair tokens. These are token IDs, not stories.
 
-There is one batch of 32 sequences and one model run. Its cached attention
+By default there is one batch of 32 sequences and one model run. Its cached attention
 selects an early head by attention to the previous token, and a late head by
 attention to earlier matching B positions. The trace uses the same cache and the
 last appearance of every pair: 128 queries, each with three matching sources.
@@ -84,11 +95,24 @@ over the full vocabulary. Report whether B is the top prediction and its probabi
 for each query. This uses the same run, without another transformer forward pass.
 
 The code checks that the pieces sum back to the cached K, attention scores, Z
-and matching-source write. No activation is removed or changed. These are additive
-contributions in the observed run, not intervention effects or a full proof of causality.
+and matching-source write. The trace removes or changes no activation: it gives additive
+contributions in the observed run. The intervention effects are measured separately, below.
 
 This decomposition needs two attention-only layers, no normalization, and
 Shortformer positions. It is not a general decomposition for arbitrary models.
+
+## Interventions and controls
+
+- **Head ablation:** multiply a head's output by zero.
+- **Path ablation:** keep the early head active, and zero its write in only one of
+  the late head's inputs: Q, K or V.
+- **Replaced A:** put a random token in place of A at every earlier occurrence and
+  keep B where it was.
+- **Token groups:** compare P(B) with the B tokens of the other pairs, the A tokens,
+  background tokens from the context, and tokens outside the context.
+
+Each condition reports how often B is the top prediction, its mean probability, the
+cross-entropy loss, and the late head's attention to earlier matching B positions.
 
 ## Run
 
@@ -138,14 +162,34 @@ python experiments/occurrence_baseline.py
 At the first occurrence the pair has not appeared yet, so there is nothing to copy.
 This is the reference for the final occurrence. Output: `work/induction/occurrence-baseline-01`.
 
+To repeat the evaluation on the 512 new sequences:
+
+```bash
+python experiments/induction_pairs.py --seed 20261127 --batch 512 --output work/induction/eval2048-trace
+python experiments/occurrence_baseline.py --seed 20261127 --batch 512 --output work/induction/eval2048-occurrence
+python experiments/followup_checks.py --eval-seed 20261127 --eval-batch 512 --output work/induction/eval2048-followup
+python experiments/head_interventions.py --eval-seed 20261127 --eval-batch 512 --chunk 64 --zero-only --output work/induction/eval2048-interventions
+python experiments/token_group_check.py --eval-seed 20261127 --eval-batch 512 --output work/induction/eval2048-token-groups
+```
+
+`--chunk 64` sends 64 sequences at a time through the model, to limit memory use.
+
 ## Output
+
+The trace writes:
 
 - `summary.md`: attention and readable key/output contribution tables.
 - `results.json`: predictions, B probabilities, logit contributions, per-edge key records, input-token value-path contributions and reconstruction errors.
 - `inputs.json`: exact inputs for the single batch.
 - `protocol.json`: settings and pinned model/tokenizer revisions.
 
-Current results: [results/value-path-reference](results/value-path-reference). See [RESULTS.md](RESULTS.md).
+The other scripts write `results.json`; the interventions also write `summary.md` and `protocol.json`.
+
+Current results, explained in [RESULTS.md](RESULTS.md):
+
+- [results/value-path-reference](results/value-path-reference): the selection run, 32 sequences.
+- [results/evaluation-reference](results/evaluation-reference): the evaluation, 512 sequences.
+
 Other result folders record earlier versions and are not the current analysis.
 There is no eigenvalue analysis in the active code.
 

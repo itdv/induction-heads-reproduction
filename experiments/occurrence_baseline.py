@@ -6,6 +6,7 @@ Run from the repository root: python experiments/occurrence_baseline.py
 
 from __future__ import annotations
 
+import argparse
 import json
 
 import torch
@@ -15,13 +16,17 @@ from pair_config import ROOT
 from pair_measurements import measure_predictions
 from pair_model import load_model, read_run
 
-OUTPUT = ROOT / "work/induction/occurrence-baseline-01"
-
 
 @torch.no_grad()
 def main() -> None:
-    settings = Settings()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--seed", type=int, default=Settings.seed)
+    parser.add_argument("--batch", type=int, default=Settings.batch)
+    parser.add_argument("--output", default="work/induction/occurrence-baseline-01")
+    args = parser.parse_args()
+    settings = Settings(seed=args.seed, batch=args.batch)
     torch.set_num_threads(settings.threads)
+    OUTPUT = ROOT / args.output
     OUTPUT.mkdir(parents=True, exist_ok=False)
 
     model = load_model()

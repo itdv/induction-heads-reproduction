@@ -1,0 +1,30 @@
+{
+  "seed": 20261127,
+  "vocabulary": 50277,
+  "occurrences": [
+    {
+      "occurrence": 1,
+      "correct": 0,
+      "total": 2048,
+      "mean_target_probability": 1.9159080693498254e-05
+    },
+    {
+      "occurrence": 2,
+      "correct": 143,
+      "total": 2048,
+      "mean_target_probability": 0.023149093613028526
+    },
+    {
+      "occurrence": 3,
+      "correct": 278,
+      "total": 2048,
+      "mean_target_probability": 0.050931330770254135
+    },
+    {
+      "occurrence": 4,
+      "correct": 380,
+      "total": 2048,
+      "mean_target_probability": 0.06859804689884186
+    }
+  ]
+}

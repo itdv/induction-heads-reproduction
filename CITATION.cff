@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: Dvir
     given-names: Itamar
-version: 0.4.0
-date-released: 2026-10-22
+version: 0.5.0
+date-released: 2026-12-25
 repository-code: "https://github.com/itdv/induction-heads-reproduction"
-abstract: "A CPU-based analysis of recurring token pairs in a pretrained two-layer attention-only transformer. Traces key and output contributions from actual cached activations, including positions and biases, without changing the run."
+abstract: "A CPU-based analysis of recurring token pairs in a pretrained two-layer attention-only transformer. Traces query, key, value and output contributions from cached activations, and tests the traced circuit with head ablations, path ablations and input controls on separate sequences."

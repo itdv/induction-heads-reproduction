@@ -1,0 +1,8 @@
+{
+  "model": "NeelNanda/Attn-Only-2L512W-Shortformer-6B-big-lr",
+  "model_revision": "438f8e124b85bde1b6e64c63e9445e31b45f5be6",
+  "discovery_seed": 20261022,
+  "eval_seed": 20261127,
+  "eval_batch": 512,
+  "training": false
+}

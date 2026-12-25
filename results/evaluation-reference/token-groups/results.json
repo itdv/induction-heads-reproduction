@@ -1,0 +1,135 @@
+{
+  "eval_seed": 20261127,
+  "eval_batch": 512,
+  "vocabulary": 50277,
+  "baseline": {
+    "queries": 2048,
+    "probability": {
+      "B": {
+        "mean": 0.0685980480906735,
+        "median": 0.0021522364113479853,
+        "mean_interval": [
+          0.06157464534044266,
+          0.07575057446956635
+        ]
+      },
+      "other_b": {
+        "mean": 3.216781779612607e-05,
+        "median": 3.7041061204945436e-06,
+        "mean_interval": [
+          2.267906893393956e-05,
+          4.447303945198655e-05
+        ]
+      },
+      "a_tokens": {
+        "mean": 3.7303888491589985e-05,
+        "median": 6.107666649768362e-06,
+        "mean_interval": [
+          2.504488656995818e-05,
+          5.408720608102158e-05
+        ]
+      },
+      "background_in_context": {
+        "mean": 2.4961497674363085e-05,
+        "median": 1.0188556188950315e-05,
+        "mean_interval": [
+          1.8313710825168528e-05,
+          3.471816671662964e-05
+        ]
+      },
+      "outside_context": {
+        "mean": 1.851270540266514e-05,
+        "median": 1.9832361431326717e-05,
+        "mean_interval": [
+          1.8372014892520383e-05,
+          1.8651124264579266e-05
+        ]
+      }
+    },
+    "top_prediction_count": {
+      "B": 380,
+      "other_b": 0,
+      "a_tokens": 0,
+      "background_in_context": 6,
+      "outside_context": 1662
+    },
+    "mean_tokens_in_group": {
+      "other_b": 3.0,
+      "a_tokens": 4.0,
+      "background_in_context": 73.3076171875,
+      "outside_context": 50195.6923828125
+    },
+    "b_rank_median": 41.0,
+    "b_over_best_other_b": {
+      "median_ratio": 231.59036254882812,
+      "share_above_1": 0.88818359375,
+      "share_above_10": 0.75146484375,
+      "share_above_100": 0.5703125
+    }
+  },
+  "earlier_triggers_replaced": {
+    "queries": 2048,
+    "probability": {
+      "B": {
+        "mean": 2.348310730065803e-05,
+        "median": 1.129925976783852e-06,
+        "mean_interval": [
+          1.5827466995688155e-05,
+          3.271902824053541e-05
+        ]
+      },
+      "other_b": {
+        "mean": 3.178727386684249e-05,
+        "median": 4.2656542973418254e-06,
+        "mean_interval": [
+          2.198146285081748e-05,
+          4.488870399654843e-05
+        ]
+      },
+      "a_tokens": {
+        "mean": 3.939528635341231e-05,
+        "median": 4.368021109257825e-06,
+        "mean_interval": [
+          2.1701511286664754e-05,
+          6.378657417371869e-05
+        ]
+      },
+      "background_in_context": {
+        "mean": 3.210659924089666e-05,
+        "median": 9.846265129453968e-06,
+        "mean_interval": [
+          2.3832955776015297e-05,
+          4.240721318637952e-05
+        ]
+      },
+      "outside_context": {
+        "mean": 1.986501371575855e-05,
+        "median": 1.9906881789211184e-05,
+        "mean_interval": [
+          1.9845165297738276e-05,
+          1.9881113985320553e-05
+        ]
+      }
+    },
+    "top_prediction_count": {
+      "B": 0,
+      "other_b": 0,
+      "a_tokens": 1,
+      "background_in_context": 9,
+      "outside_context": 2038
+    },
+    "mean_tokens_in_group": {
+      "other_b": 3.0,
+      "a_tokens": 4.0,
+      "background_in_context": 85.2880859375,
+      "outside_context": 50183.7119140625
+    },
+    "b_rank_median": 17198.0,
+    "b_over_best_other_b": {
+      "median_ratio": 0.12886422872543335,
+      "share_above_1": 0.2275390625,
+      "share_above_10": 0.05859375,
+      "share_above_100": 0.01123046875
+    }
+  }
+}

@@ -1,0 +1,597 @@
+{
+  "logit_path_error": 1.9073486328125e-06,
+  "chosen_on_discovery": {
+    "previous_token_head": "L0H3",
+    "value_head": "L0H2",
+    "induction_head": "L1H5"
+  },
+  "discovery_baseline": {
+    "queries": 128,
+    "top1_rate": 0.2109375,
+    "top1_interval": [
+      0.1484375,
+      0.28125
+    ],
+    "mean_probability": 0.09121856093406677,
+    "mean_loss": 6.237868785858154,
+    "loss_interval": [
+      5.601513862609863,
+      6.904646396636963
+    ],
+    "beats_other_pairs_rate": 0.9140625,
+    "mean_other_pair_probability": 1.6902788047445938e-05,
+    "late_head_matching_attention": 0.6027035713195801
+  },
+  "baseline": {
+    "queries": 2048,
+    "top1_rate": 0.185546875,
+    "top1_interval": [
+      0.1689453125,
+      0.2021484375
+    ],
+    "mean_probability": 0.06859804689884186,
+    "mean_loss": 6.378613471984863,
+    "loss_interval": [
+      6.211380481719971,
+      6.546606063842773
+    ],
+    "beats_other_pairs_rate": 0.88818359375,
+    "mean_other_pair_probability": 3.21678162436001e-05,
+    "late_head_matching_attention": 0.5967442393302917
+  },
+  "by_occurrence": {
+    "1": {
+      "queries": 2048,
+      "top1_rate": 0.0,
+      "top1_interval": [
+        0.0,
+        0.0
+      ],
+      "mean_probability": 1.915907887450885e-05,
+      "mean_loss": 15.055204391479492,
+      "loss_interval": [
+        14.930632591247559,
+        15.17320442199707
+      ],
+      "beats_other_pairs_rate": 0.197265625,
+      "mean_other_pair_probability": 2.402818063274026e-05,
+      "late_head_matching_attention": 0.0
+    },
+    "2": {
+      "queries": 2048,
+      "top1_rate": 0.06982421875,
+      "top1_interval": [
+        0.05859375,
+        0.08056640625
+      ],
+      "mean_probability": 0.023149093613028526,
+      "mean_loss": 8.9760160446167,
+      "loss_interval": [
+        8.80387020111084,
+        9.148897171020508
+      ],
+      "beats_other_pairs_rate": 0.736328125,
+      "mean_other_pair_probability": 2.6569341571303084e-05,
+      "late_head_matching_attention": 0.40111440420150757
+    },
+    "3": {
+      "queries": 2048,
+      "top1_rate": 0.1357421875,
+      "top1_interval": [
+        0.12158203125,
+        0.150390625
+      ],
+      "mean_probability": 0.050931330770254135,
+      "mean_loss": 7.223697662353516,
+      "loss_interval": [
+        7.051490783691406,
+        7.388089179992676
+      ],
+      "beats_other_pairs_rate": 0.8525390625,
+      "mean_other_pair_probability": 3.107510565314442e-05,
+      "late_head_matching_attention": 0.5272102952003479
+    },
+    "4": {
+      "queries": 2048,
+      "top1_rate": 0.185546875,
+      "top1_interval": [
+        0.1689453125,
+        0.2021484375
+      ],
+      "mean_probability": 0.06859804689884186,
+      "mean_loss": 6.378613471984863,
+      "loss_interval": [
+        6.211380481719971,
+        6.546606063842773
+      ],
+      "beats_other_pairs_rate": 0.88818359375,
+      "mean_other_pair_probability": 3.21678162436001e-05,
+      "late_head_matching_attention": 0.5967442393302917
+    }
+  },
+  "earlier_triggers_replaced": {
+    "queries": 2048,
+    "top1_rate": 0.0,
+    "top1_interval": [
+      0.0,
+      0.0
+    ],
+    "mean_probability": 2.348310772504192e-05,
+    "mean_loss": 13.968209266662598,
+    "loss_interval": [
+      13.83814811706543,
+      14.092055320739746
+    ],
+    "beats_other_pairs_rate": 0.2275390625,
+    "mean_other_pair_probability": 3.178727638442069e-05,
+    "late_head_matching_attention": 0.007614698726683855
+  },
+  "zero_ablation": {
+    "L0H0": {
+      "queries": 2048,
+      "top1_rate": 0.2138671875,
+      "top1_interval": [
+        0.1962890625,
+        0.23095703125
+      ],
+      "mean_probability": 0.07900102436542511,
+      "mean_loss": 6.050721168518066,
+      "loss_interval": [
+        5.882479667663574,
+        6.215620040893555
+      ],
+      "beats_other_pairs_rate": 0.9033203125,
+      "mean_other_pair_probability": 3.538365854183212e-05,
+      "late_head_matching_attention": 0.6274089217185974
+    },
+    "L0H1": {
+      "queries": 2048,
+      "top1_rate": 0.14697265625,
+      "top1_interval": [
+        0.1318359375,
+        0.16065676510334015
+      ],
+      "mean_probability": 0.05401363596320152,
+      "mean_loss": 6.969602108001709,
+      "loss_interval": [
+        6.800081253051758,
+        7.142001628875732
+      ],
+      "beats_other_pairs_rate": 0.869140625,
+      "mean_other_pair_probability": 3.231666414649226e-05,
+      "late_head_matching_attention": 0.5664089918136597
+    },
+    "L0H2": {
+      "queries": 2048,
+      "top1_rate": 0.00048828125,
+      "top1_interval": [
+        0.0,
+        0.00146484375
+      ],
+      "mean_probability": 9.913678513839841e-05,
+      "mean_loss": 11.949468612670898,
+      "loss_interval": [
+        11.858668327331543,
+        12.036930084228516
+      ],
+      "beats_other_pairs_rate": 0.36279296875,
+      "mean_other_pair_probability": 1.9457093003438786e-05,
+      "late_head_matching_attention": 0.09967740625143051
+    },
+    "L0H3": {
+      "queries": 2048,
+      "top1_rate": 0.0,
+      "top1_interval": [
+        0.0,
+        0.0
+      ],
+      "mean_probability": 2.2052885469747707e-05,
+      "mean_loss": 13.316622734069824,
+      "loss_interval": [
+        13.21118450164795,
+        13.418046951293945
+      ],
+      "beats_other_pairs_rate": 0.23779296875,
+      "mean_other_pair_probability": 2.4410916012129746e-05,
+      "late_head_matching_attention": 0.002011068630963564
+    },
+    "L0H4": {
+      "queries": 2048,
+      "top1_rate": 0.28466796875,
+      "top1_interval": [
+        0.26610106229782104,
+        0.30419921875
+      ],
+      "mean_probability": 0.11709263920783997,
+      "mean_loss": 5.457647323608398,
+      "loss_interval": [
+        5.284862041473389,
+        5.622732639312744
+      ],
+      "beats_other_pairs_rate": 0.90869140625,
+      "mean_other_pair_probability": 8.659146260470152e-05,
+      "late_head_matching_attention": 0.7251042723655701
+    },
+    "L0H5": {
+      "queries": 2048,
+      "top1_rate": 0.25341796875,
+      "top1_interval": [
+        0.234375,
+        0.27197265625
+      ],
+      "mean_probability": 0.09124826639890671,
+      "mean_loss": 5.545982360839844,
+      "loss_interval": [
+        5.3822784423828125,
+        5.710565567016602
+      ],
+      "beats_other_pairs_rate": 0.92236328125,
+      "mean_other_pair_probability": 3.0009552574483678e-05,
+      "late_head_matching_attention": 0.6719399094581604
+    },
+    "L0H6": {
+      "queries": 2048,
+      "top1_rate": 0.13525390625,
+      "top1_interval": [
+        0.12158203125,
+        0.14990234375
+      ],
+      "mean_probability": 0.05348570644855499,
+      "mean_loss": 7.170498847961426,
+      "loss_interval": [
+        7.005899906158447,
+        7.34472131729126
+      ],
+      "beats_other_pairs_rate": 0.88037109375,
+      "mean_other_pair_probability": 2.2470829208032228e-05,
+      "late_head_matching_attention": 0.5791138410568237
+    },
+    "L0H7": {
+      "queries": 2048,
+      "top1_rate": 0.16064453125,
+      "top1_interval": [
+        0.1455078125,
+        0.17578125
+      ],
+      "mean_probability": 0.061848267912864685,
+      "mean_loss": 6.732076644897461,
+      "loss_interval": [
+        6.567811965942383,
+        6.903097629547119
+      ],
+      "beats_other_pairs_rate": 0.88623046875,
+      "mean_other_pair_probability": 2.6043388061225414e-05,
+      "late_head_matching_attention": 0.5789703130722046
+    },
+    "L1H0": {
+      "queries": 2048,
+      "top1_rate": 0.1943359375,
+      "top1_interval": [
+        0.17772217094898224,
+        0.21044921875
+      ],
+      "mean_probability": 0.0696248933672905,
+      "mean_loss": 6.301652908325195,
+      "loss_interval": [
+        6.1350908279418945,
+        6.465480804443359
+      ],
+      "beats_other_pairs_rate": 0.88720703125,
+      "mean_other_pair_probability": 3.364265285199508e-05,
+      "late_head_matching_attention": 0.5967442393302917
+    },
+    "L1H1": {
+      "queries": 2048,
+      "top1_rate": 0.15234375,
+      "top1_interval": [
+        0.13720703125,
+        0.16796875
+      ],
+      "mean_probability": 0.057597268372774124,
+      "mean_loss": 6.727965354919434,
+      "loss_interval": [
+        6.555106163024902,
+        6.899231910705566
+      ],
+      "beats_other_pairs_rate": 0.88330078125,
+      "mean_other_pair_probability": 2.5975114112952724e-05,
+      "late_head_matching_attention": 0.5967442393302917
+    },
+    "L1H2": {
+      "queries": 2048,
+      "top1_rate": 0.130859375,
+      "top1_interval": [
+        0.11669921875,
+        0.1455078125
+      ],
+      "mean_probability": 0.048560768365859985,
+      "mean_loss": 7.153632640838623,
+      "loss_interval": [
+        6.986388206481934,
+        7.325218200683594
+      ],
+      "beats_other_pairs_rate": 0.88037109375,
+      "mean_other_pair_probability": 1.989708653127309e-05,
+      "late_head_matching_attention": 0.5967442393302917
+    },
+    "L1H3": {
+      "queries": 2048,
+      "top1_rate": 0.17919921875,
+      "top1_interval": [
+        0.16357421875,
+        0.1953125
+      ],
+      "mean_probability": 0.06602433323860168,
+      "mean_loss": 6.437520503997803,
+      "loss_interval": [
+        6.2743754386901855,
+        6.603999137878418
+      ],
+      "beats_other_pairs_rate": 0.90087890625,
+      "mean_other_pair_probability": 2.5823213945841417e-05,
+      "late_head_matching_attention": 0.5967442393302917
+    },
+    "L1H4": {
+      "queries": 2048,
+      "top1_rate": 0.22021484375,
+      "top1_interval": [
+        0.20262451469898224,
+        0.23779296875
+      ],
+      "mean_probability": 0.07534271478652954,
+      "mean_loss": 6.036908149719238,
+      "loss_interval": [
+        5.880049705505371,
+        6.194226264953613
+      ],
+      "beats_other_pairs_rate": 0.89794921875,
+      "mean_other_pair_probability": 3.5836215829476714e-05,
+      "late_head_matching_attention": 0.5967442393302917
+    },
+    "L1H5": {
+      "queries": 2048,
+      "top1_rate": 0.0,
+      "top1_interval": [
+        0.0,
+        0.0
+      ],
+      "mean_probability": 5.511164999916218e-05,
+      "mean_loss": 13.410443305969238,
+      "loss_interval": [
+        13.288305282592773,
+        13.526372909545898
+      ],
+      "beats_other_pairs_rate": 0.3037109375,
+      "mean_other_pair_probability": 2.3157173927756958e-05,
+      "late_head_matching_attention": 0.5967442393302917
+    },
+    "L1H6": {
+      "queries": 2048,
+      "top1_rate": 0.19091796875,
+      "top1_interval": [
+        0.173828125,
+        0.20751953125
+      ],
+      "mean_probability": 0.07299725711345673,
+      "mean_loss": 6.2520270347595215,
+      "loss_interval": [
+        6.094132423400879,
+        6.416139602661133
+      ],
+      "beats_other_pairs_rate": 0.89599609375,
+      "mean_other_pair_probability": 3.3337426430080086e-05,
+      "late_head_matching_attention": 0.5967442393302917
+    },
+    "L1H7": {
+      "queries": 2048,
+      "top1_rate": 0.19287109375,
+      "top1_interval": [
+        0.17626953125,
+        0.20947265625
+      ],
+      "mean_probability": 0.06993959099054337,
+      "mean_loss": 6.300788879394531,
+      "loss_interval": [
+        6.135283470153809,
+        6.465542316436768
+      ],
+      "beats_other_pairs_rate": 0.89111328125,
+      "mean_other_pair_probability": 3.2286821806337684e-05,
+      "late_head_matching_attention": 0.5967442393302917
+    },
+    "L0H3+L0H2": {
+      "queries": 2048,
+      "top1_rate": 0.0,
+      "top1_interval": [
+        0.0,
+        0.0
+      ],
+      "mean_probability": 1.8534563423600048e-05,
+      "mean_loss": 12.677468299865723,
+      "loss_interval": [
+        12.594131469726562,
+        12.755914688110352
+      ],
+      "beats_other_pairs_rate": 0.22314453125,
+      "mean_other_pair_probability": 1.912342668219935e-05,
+      "late_head_matching_attention": 0.0017325073713436723
+    },
+    "L0H3+L1H5": {
+      "queries": 2048,
+      "top1_rate": 0.0,
+      "top1_interval": [
+        0.0,
+        0.0
+      ],
+      "mean_probability": 2.0228373614372686e-05,
+      "mean_loss": 13.538714408874512,
+      "loss_interval": [
+        13.431293487548828,
+        13.645381927490234
+      ],
+      "beats_other_pairs_rate": 0.2421875,
+      "mean_other_pair_probability": 2.177902752009686e-05,
+      "late_head_matching_attention": 0.002011068630963564
+    },
+    "L0H2+L1H5": {
+      "queries": 2048,
+      "top1_rate": 0.0,
+      "top1_interval": [
+        0.0,
+        0.0
+      ],
+      "mean_probability": 2.0512776245595887e-05,
+      "mean_loss": 12.945843696594238,
+      "loss_interval": [
+        12.851644515991211,
+        13.031123161315918
+      ],
+      "beats_other_pairs_rate": 0.248046875,
+      "mean_other_pair_probability": 1.7105361621361226e-05,
+      "late_head_matching_attention": 0.09967740625143051
+    },
+    "all three circuit heads": {
+      "queries": 2048,
+      "top1_rate": 0.0,
+      "top1_interval": [
+        0.0,
+        0.0
+      ],
+      "mean_probability": 1.6674330254318193e-05,
+      "mean_loss": 12.926970481872559,
+      "loss_interval": [
+        12.837650299072266,
+        13.010690689086914
+      ],
+      "beats_other_pairs_rate": 0.2275390625,
+      "mean_other_pair_probability": 1.7264475900446996e-05,
+      "late_head_matching_attention": 0.0017325073713436723
+    },
+    "all other heads together": {
+      "queries": 2048,
+      "top1_rate": 0.2275390625,
+      "top1_interval": [
+        0.20994873344898224,
+        0.24609375
+      ],
+      "mean_probability": 0.07776708900928497,
+      "mean_loss": 5.851912975311279,
+      "loss_interval": [
+        5.701672554016113,
+        6.009255409240723
+      ],
+      "beats_other_pairs_rate": 0.93896484375,
+      "mean_other_pair_probability": 2.0184408640488982e-05,
+      "late_head_matching_attention": 0.7119999527931213
+    }
+  },
+  "path_zero_ablation": {
+    "L0H3 -> Q of L1H5": {
+      "queries": 2048,
+      "top1_rate": 0.19091796875,
+      "top1_interval": [
+        0.173828125,
+        0.2080078125
+      ],
+      "mean_probability": 0.06920798867940903,
+      "mean_loss": 6.290158748626709,
+      "loss_interval": [
+        6.1177473068237305,
+        6.460036754608154
+      ],
+      "beats_other_pairs_rate": 0.89794921875,
+      "mean_other_pair_probability": 3.0089209758443758e-05,
+      "late_head_matching_attention": 0.6042872667312622
+    },
+    "L0H3 -> K of L1H5": {
+      "queries": 2048,
+      "top1_rate": 0.0,
+      "top1_interval": [
+        0.0,
+        0.0
+      ],
+      "mean_probability": 5.84322442591656e-05,
+      "mean_loss": 13.217134475708008,
+      "loss_interval": [
+        13.098856925964355,
+        13.329668045043945
+      ],
+      "beats_other_pairs_rate": 0.30810546875,
+      "mean_other_pair_probability": 2.55668128374964e-05,
+      "late_head_matching_attention": 0.002303100423887372
+    },
+    "L0H3 -> V of L1H5": {
+      "queries": 2048,
+      "top1_rate": 0.1669921875,
+      "top1_interval": [
+        0.15185546875,
+        0.18262942135334015
+      ],
+      "mean_probability": 0.06193138286471367,
+      "mean_loss": 6.611523151397705,
+      "loss_interval": [
+        6.43923282623291,
+        6.777142524719238
+      ],
+      "beats_other_pairs_rate": 0.884765625,
+      "mean_other_pair_probability": 3.263157850597054e-05,
+      "late_head_matching_attention": 0.596744179725647
+    },
+    "L0H2 -> Q of L1H5": {
+      "queries": 2048,
+      "top1_rate": 0.0029296875,
+      "top1_interval": [
+        0.0009765625,
+        0.00537109375
+      ],
+      "mean_probability": 0.0006542533519677818,
+      "mean_loss": 11.981807708740234,
+      "loss_interval": [
+        11.859992980957031,
+        12.106500625610352
+      ],
+      "beats_other_pairs_rate": 0.44970703125,
+      "mean_other_pair_probability": 2.6345278456574306e-05,
+      "late_head_matching_attention": 0.09797365963459015
+    },
+    "L0H2 -> K of L1H5": {
+      "queries": 2048,
+      "top1_rate": 0.185546875,
+      "top1_interval": [
+        0.16943359375,
+        0.20166015625
+      ],
+      "mean_probability": 0.06584271788597107,
+      "mean_loss": 6.359243392944336,
+      "loss_interval": [
+        6.192334175109863,
+        6.520364284515381
+      ],
+      "beats_other_pairs_rate": 0.8876953125,
+      "mean_other_pair_probability": 3.299228774267249e-05,
+      "late_head_matching_attention": 0.6003773212432861
+    },
+    "L0H2 -> V of L1H5": {
+      "queries": 2048,
+      "top1_rate": 0.0244140625,
+      "top1_interval": [
+        0.01806640625,
+        0.03173828125
+      ],
+      "mean_probability": 0.006943695247173309,
+      "mean_loss": 8.785821914672852,
+      "loss_interval": [
+        8.645147323608398,
+        8.926158905029297
+      ],
+      "beats_other_pairs_rate": 0.77392578125,
+      "mean_other_pair_probability": 2.9883300157962367e-05,
+      "late_head_matching_attention": 0.596744179725647
+    }
+  },
+  "circuit": [
+    "L0H3",
+    "L0H2",
+    "L1H5"
+  ]
+}
